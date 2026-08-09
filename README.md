@@ -6,6 +6,12 @@ A desktop app that isolates the bassline from a full mix with AI source separati
 
 ---
 
+## See it in action
+
+![Live tab visualizer — bass isolated and transcribed in real time](docs/demo.gif)
+
+*The visualizer during playback: detected notes flow across the 5-string fretboard timeline while the song plays. Bass-only, no-bass and original tracks have independent volume — practice with the band, without the bassist.*
+
 ## Sample output
 
 Real, unedited output from the transcription pipeline — *Billie Jean* (Michael Jackson), opening riff, detected from the original audio and auto-fingered onto a 5-string bass:
