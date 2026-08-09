@@ -36,5 +36,5 @@ audio (mp3/wav/YouTube) → AI source separation (bass stem)
 
 ## About this repository
 
-The application is a commercial product; its source code is private.
+The application's source code is private.
 This repository hosts the **optional GPU acceleration pack** (CUDA runtime DLLs) that the app downloads on demand — see [Releases](../../releases).
