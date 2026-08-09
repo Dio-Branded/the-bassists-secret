@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Bassist's Secret — Demo</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #0d1117; color: #e6edf3;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    min-height: 100vh; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; padding: 24px; gap: 18px;
+  }
+  h1 { font-size: 22px; letter-spacing: -0.01em; }
+  h1 span { color: #58a6ff; }
+  p { color: #8b949e; font-size: 14px; max-width: 640px; text-align: center; line-height: 1.5; }
+  video {
+    width: 100%; max-width: 960px; border-radius: 10px;
+    border: 1px solid #30363d; box-shadow: 0 8px 40px rgba(0,0,0,.5);
+  }
+  a { color: #58a6ff; text-decoration: none; font-size: 14px; }
+</style>
+</head>
+<body>
+  <h1>The Bassist's Secret — <span>live demo</span></h1>
+  <p>The tab visualizer during playback: bass isolated from the full mix and transcribed
+     onto a 5-string fretboard timeline. Turn up the volume — the prominent bass line
+     over the backing track is the app's own practice mix.</p>
+  <video src="demo.mp4" controls playsinline></video>
+  <a href="https://github.com/Dio-Branded/the-bassists-secret">← Back to the repository</a>
+</body>
+</html>
