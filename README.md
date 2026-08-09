@@ -12,7 +12,7 @@ A desktop app that isolates the bassline from a full mix with AI source separati
 
 *The visualizer during playback: detected notes flow across the 5-string fretboard timeline while the song plays. Bass-only, no-bass and original tracks have independent volume — practice with the band, without the bassist.*
 
-🔊 **[Watch the same demo with audio](docs/demo.mp4)** — hear the isolated bass over the mix while the tab scrolls.
+🔊 **[Watch the same demo with audio](https://dio-branded.github.io/the-bassists-secret/)** — hear the isolated bass over the mix while the tab scrolls.
 
 ## Sample output
 
